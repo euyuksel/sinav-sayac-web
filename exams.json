@@ -1,0 +1,72 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-09",
+  "exams": [
+    {
+      "id": "msu-2027",
+      "name": "MSÜ",
+      "group": "MSÜ",
+      "date": "2027-03-20T10:15:00+03:00"
+    },
+    {
+      "id": "ales1-2027",
+      "name": "ALES/1",
+      "group": "ALES",
+      "date": "2027-04-18T10:15:00+03:00"
+    },
+    {
+      "id": "lgs-2027",
+      "name": "LGS",
+      "group": "LGS",
+      "date": "2027-06-13T09:30:00+03:00"
+    },
+    {
+      "id": "tyt-2027",
+      "name": "YKS · TYT",
+      "group": "YKS",
+      "date": "2027-06-19T10:15:00+03:00"
+    },
+    {
+      "id": "ayt-2027",
+      "name": "YKS · AYT",
+      "group": "YKS",
+      "date": "2027-06-20T10:15:00+03:00"
+    },
+    {
+      "id": "ydt-2027",
+      "name": "YKS · YDT",
+      "group": "YKS",
+      "date": "2027-06-20T15:45:00+03:00"
+    },
+    {
+      "id": "ales2-2027",
+      "name": "ALES/2",
+      "group": "ALES",
+      "date": "2027-07-11T10:15:00+03:00"
+    },
+    {
+      "id": "dgs-2027",
+      "name": "DGS",
+      "group": "DGS",
+      "date": "2027-07-18T10:15:00+03:00"
+    },
+    {
+      "id": "kpss-gygk-2027",
+      "name": "KPSS · GY-GK",
+      "group": "KPSS",
+      "date": "2027-09-12T10:15:00+03:00"
+    },
+    {
+      "id": "kpss-ab-2027",
+      "name": "KPSS · Alan Bilgisi",
+      "group": "KPSS",
+      "date": "2027-09-18T10:15:00+03:00"
+    },
+    {
+      "id": "ales3-2027",
+      "name": "ALES/3",
+      "group": "ALES",
+      "date": "2027-11-28T10:15:00+03:00"
+    }
+  ]
+}
