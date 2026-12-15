@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-16",
+  "exams": [
+    {
+      "id": "matura27-de",
+      "name": "Matura: Deutsch",
+      "group": "Matura",
+      "date": "2027-05-05T08:00:00+02:00"
+    },
+    {
+      "id": "matura27-it",
+      "name": "Matura: Italienisch",
+      "group": "Matura",
+      "date": "2027-05-07T08:00:00+02:00"
+    },
+    {
+      "id": "matura27-ma",
+      "name": "Matura: Mathematik",
+      "group": "Matura",
+      "date": "2027-05-10T08:00:00+02:00"
+    },
+    {
+      "id": "matura27-en",
+      "name": "Matura: Englisch",
+      "group": "Matura",
+      "date": "2027-05-11T08:00:00+02:00"
+    },
+    {
+      "id": "matura27-la",
+      "name": "Matura: Latein (AHS)",
+      "group": "Matura",
+      "date": "2027-05-12T08:00:00+02:00"
+    },
+    {
+      "id": "matura27-fr",
+      "name": "Matura: Französisch",
+      "group": "Matura",
+      "date": "2027-05-13T08:00:00+02:00"
+    },
+    {
+      "id": "matura27-es",
+      "name": "Matura: Spanisch (u. a.)",
+      "group": "Matura",
+      "date": "2027-05-14T08:00:00+02:00"
+    },
+    {
+      "id": "matura27-gr",
+      "name": "Matura: Griechisch (AHS)",
+      "group": "Matura",
+      "date": "2027-05-21T08:00:00+02:00"
+    },
+    {
+      "id": "medat27",
+      "name": "MedAT",
+      "group": "MedAT",
+      "date": "2027-07-09T09:00:00+02:00"
+    }
+  ]
+}
