@@ -1,0 +1,34 @@
+{
+  "format": 1,
+  "version": 1,
+  "updatedAt": "2026-12-15",
+  "note": "Kodlar (code) QR planlarında saklanır: bir kod asla silinmez ya da başka derse verilmez. Kaldırılan ders için \"retired\": true eklenir. TYT'de Geometri resmi olarak Temel Matematik testinin parçasıdır; çalışma planında ayrı ders olarak tutulur.",
+  "sources": [
+    { "group": "lgs", "title": "MEB: LGS kapsamındaki merkezi sınava ilişkin sıkça sorulan sorular", "url": "https://www.meb.gov.tr/lgs-kapsamindaki-merkezi-sinava-iliskin-sikca-sorulan-sorular-yanitlandi/haber/36796/tr" },
+    { "group": "tyt,ayt-say,ayt-ea,ayt-soz", "title": "ÖSYM: YKS sınav grubu ve kılavuz", "url": "https://www.osym.gov.tr/SinavGrubu/Index/2" }
+  ],
+  "subjects": [
+    { "code": "tr", "name": "Türkçe", "full": "Türkçe", "aliases": [] },
+    { "code": "mat", "name": "Matematik", "full": "Matematik", "aliases": ["Temel Matematik", "Mat"] },
+    { "code": "geo", "name": "Geometri", "full": "Geometri", "aliases": [] },
+    { "code": "fen", "name": "Fen Bilimleri", "full": "Fen Bilimleri", "aliases": ["Fen"] },
+    { "code": "fiz", "name": "Fizik", "full": "Fizik", "aliases": [] },
+    { "code": "kim", "name": "Kimya", "full": "Kimya", "aliases": [] },
+    { "code": "bio", "name": "Biyoloji", "full": "Biyoloji", "aliases": [] },
+    { "code": "sos", "name": "Sosyal Bilimler", "full": "Sosyal Bilimler", "aliases": ["Sosyal"] },
+    { "code": "edb", "name": "Edebiyat", "full": "Türk Dili ve Edebiyatı", "aliases": ["Türk Edebiyatı", "Dil ve Anlatım"] },
+    { "code": "tar", "name": "Tarih", "full": "Tarih", "aliases": ["Tarih-1", "Tarih-2"] },
+    { "code": "cog", "name": "Coğrafya", "full": "Coğrafya", "aliases": ["Coğrafya-1", "Coğrafya-2"] },
+    { "code": "fel", "name": "Felsefe", "full": "Felsefe Grubu", "aliases": ["Psikoloji", "Sosyoloji", "Mantık"] },
+    { "code": "din", "name": "Din Kültürü", "full": "Din Kültürü ve Ahlak Bilgisi", "aliases": ["Din", "Din Kültürü ve Ahlak"] },
+    { "code": "ink", "name": "İnkılap Tarihi", "full": "T.C. İnkılap Tarihi ve Atatürkçülük", "aliases": ["İnkılap", "Atatürkçülük"] },
+    { "code": "ydl", "name": "İngilizce", "full": "Yabancı Dil", "aliases": ["Yabancı Dil", "İngilizce"] }
+  ],
+  "groups": [
+    { "id": "lgs", "name": "LGS", "subjects": ["tr", "mat", "fen", "ink", "din", "ydl"] },
+    { "id": "tyt", "name": "TYT", "subjects": ["tr", "mat", "geo", "fiz", "kim", "bio", "tar", "cog", "fel", "din"] },
+    { "id": "ayt-say", "name": "AYT Sayısal", "subjects": ["mat", "geo", "fiz", "kim", "bio"] },
+    { "id": "ayt-ea", "name": "AYT Eşit Ağırlık", "subjects": ["mat", "geo", "edb", "tar", "cog"] },
+    { "id": "ayt-soz", "name": "AYT Sözel", "subjects": ["edb", "tar", "cog", "fel", "din"] }
+  ]
+}
