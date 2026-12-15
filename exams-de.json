@@ -1,0 +1,889 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-10",
+  "regions": [
+    {
+      "id": "BW",
+      "name": "Baden-Württemberg"
+    },
+    {
+      "id": "BY",
+      "name": "Bayern"
+    },
+    {
+      "id": "BE",
+      "name": "Berlin"
+    },
+    {
+      "id": "BB",
+      "name": "Brandenburg"
+    },
+    {
+      "id": "HB",
+      "name": "Bremen"
+    },
+    {
+      "id": "HH",
+      "name": "Hamburg"
+    },
+    {
+      "id": "HE",
+      "name": "Hessen"
+    },
+    {
+      "id": "MV",
+      "name": "Mecklenburg-Vorpommern"
+    },
+    {
+      "id": "NI",
+      "name": "Niedersachsen"
+    },
+    {
+      "id": "NW",
+      "name": "Nordrhein-Westfalen"
+    },
+    {
+      "id": "RP",
+      "name": "Rheinland-Pfalz (G8GTS/BGY)"
+    },
+    {
+      "id": "RP9",
+      "name": "Rheinland-Pfalz (G9/IGS)"
+    },
+    {
+      "id": "SL",
+      "name": "Saarland"
+    },
+    {
+      "id": "SN",
+      "name": "Sachsen"
+    },
+    {
+      "id": "ST",
+      "name": "Sachsen-Anhalt"
+    },
+    {
+      "id": "SH",
+      "name": "Schleswig-Holstein"
+    },
+    {
+      "id": "TH",
+      "name": "Thüringen"
+    },
+    {
+      "id": "IHK",
+      "name": "IHK-Abschlussprüfung"
+    },
+    {
+      "id": "MED",
+      "name": "Medizin (IMPP)"
+    }
+  ],
+  "exams": [
+    {
+      "id": "abi27-bw-start",
+      "name": "Abitur: erste Prüfung",
+      "group": "Abitur",
+      "region": "BW",
+      "date": "2027-04-16T09:00:00+02:00"
+    },
+    {
+      "id": "abi27-bw-de",
+      "name": "Abitur: Deutsch",
+      "group": "Abitur",
+      "region": "BW",
+      "date": "2027-04-27T09:00:00+02:00"
+    },
+    {
+      "id": "abi27-bw-en",
+      "name": "Abitur: Englisch",
+      "group": "Abitur",
+      "region": "BW",
+      "date": "2027-04-30T09:00:00+02:00"
+    },
+    {
+      "id": "abi27-bw-ma",
+      "name": "Abitur: Mathe",
+      "group": "Abitur",
+      "region": "BW",
+      "date": "2027-05-05T09:00:00+02:00"
+    },
+    {
+      "id": "abi27-by-start",
+      "name": "Abitur: erste Prüfung",
+      "group": "Abitur",
+      "region": "BY",
+      "date": "2027-04-21T09:00:00+02:00"
+    },
+    {
+      "id": "abi27-by-de",
+      "name": "Abitur: Deutsch (eA)",
+      "group": "Abitur",
+      "region": "BY",
+      "date": "2027-04-27T09:00:00+02:00"
+    },
+    {
+      "id": "abi27-by-de-ga",
+      "name": "Abitur: Deutsch (gA)",
+      "group": "Abitur",
+      "region": "BY",
+      "date": "2027-05-07T09:00:00+02:00"
+    },
+    {
+      "id": "abi27-by-en",
+      "name": "Abitur: Englisch",
+      "group": "Abitur",
+      "region": "BY",
+      "date": "2027-04-30T09:00:00+02:00"
+    },
+    {
+      "id": "abi27-by-ma",
+      "name": "Abitur: Mathe",
+      "group": "Abitur",
+      "region": "BY",
+      "date": "2027-05-05T09:00:00+02:00"
+    },
+    {
+      "id": "abi27-be-start",
+      "name": "Abitur: erste Prüfung",
+      "group": "Abitur",
+      "region": "BE",
+      "date": "2027-04-07T09:00:00+02:00"
+    },
+    {
+      "id": "abi27-be-de",
+      "name": "Abitur: Deutsch",
+      "group": "Abitur",
+      "region": "BE",
+      "date": "2027-04-27T09:00:00+02:00"
+    },
+    {
+      "id": "abi27-be-en",
+      "name": "Abitur: Englisch",
+      "group": "Abitur",
+      "region": "BE",
+      "date": "2027-04-30T09:00:00+02:00"
+    },
+    {
+      "id": "abi27-be-ma",
+      "name": "Abitur: Mathe",
+      "group": "Abitur",
+      "region": "BE",
+      "date": "2027-05-05T09:00:00+02:00"
+    },
+    {
+      "id": "abi27-bb-start",
+      "name": "Abitur: erste Prüfung",
+      "group": "Abitur",
+      "region": "BB",
+      "date": "2027-04-16T09:00:00+02:00"
+    },
+    {
+      "id": "abi27-bb-de",
+      "name": "Abitur: Deutsch",
+      "group": "Abitur",
+      "region": "BB",
+      "date": "2027-04-28T09:00:00+02:00"
+    },
+    {
+      "id": "abi27-bb-en",
+      "name": "Abitur: Englisch",
+      "group": "Abitur",
+      "region": "BB",
+      "date": "2027-04-30T09:00:00+02:00"
+    },
+    {
+      "id": "abi27-bb-ma",
+      "name": "Abitur: Mathe",
+      "group": "Abitur",
+      "region": "BB",
+      "date": "2027-05-05T09:00:00+02:00"
+    },
+    {
+      "id": "abi27-hb-start",
+      "name": "Abitur: erste Prüfung",
+      "group": "Abitur",
+      "region": "HB",
+      "date": "2027-04-13T09:00:00+02:00"
+    },
+    {
+      "id": "abi27-hb-de",
+      "name": "Abitur: Deutsch",
+      "group": "Abitur",
+      "region": "HB",
+      "date": "2027-04-27T09:00:00+02:00"
+    },
+    {
+      "id": "abi27-hb-en",
+      "name": "Abitur: Englisch",
+      "group": "Abitur",
+      "region": "HB",
+      "date": "2027-04-30T09:00:00+02:00"
+    },
+    {
+      "id": "abi27-hb-ma",
+      "name": "Abitur: Mathe",
+      "group": "Abitur",
+      "region": "HB",
+      "date": "2027-05-05T09:00:00+02:00"
+    },
+    {
+      "id": "abi27-hh-start",
+      "name": "Abitur: erste Prüfung",
+      "group": "Abitur",
+      "region": "HH",
+      "date": "2027-04-13T09:00:00+02:00"
+    },
+    {
+      "id": "abi27-he-start",
+      "name": "Abitur: erste Prüfung",
+      "group": "Abitur",
+      "region": "HE",
+      "date": "2027-04-15T09:00:00+02:00"
+    },
+    {
+      "id": "abi27-he-de",
+      "name": "Abitur: Deutsch",
+      "group": "Abitur",
+      "region": "HE",
+      "date": "2027-04-27T09:00:00+02:00"
+    },
+    {
+      "id": "abi27-he-en",
+      "name": "Abitur: Englisch",
+      "group": "Abitur",
+      "region": "HE",
+      "date": "2027-04-30T09:00:00+02:00"
+    },
+    {
+      "id": "abi27-he-ma",
+      "name": "Abitur: Mathe",
+      "group": "Abitur",
+      "region": "HE",
+      "date": "2027-05-05T09:00:00+02:00"
+    },
+    {
+      "id": "abi27-mv-start",
+      "name": "Abitur: erste Prüfung",
+      "group": "Abitur",
+      "region": "MV",
+      "date": "2027-04-16T09:00:00+02:00"
+    },
+    {
+      "id": "abi27-mv-de",
+      "name": "Abitur: Deutsch",
+      "group": "Abitur",
+      "region": "MV",
+      "date": "2027-04-27T09:00:00+02:00"
+    },
+    {
+      "id": "abi27-mv-en",
+      "name": "Abitur: Englisch",
+      "group": "Abitur",
+      "region": "MV",
+      "date": "2027-04-30T09:00:00+02:00"
+    },
+    {
+      "id": "abi27-mv-ma",
+      "name": "Abitur: Mathe",
+      "group": "Abitur",
+      "region": "MV",
+      "date": "2027-05-05T09:00:00+02:00"
+    },
+    {
+      "id": "abi27-ni-start",
+      "name": "Abitur: erste Prüfung",
+      "group": "Abitur",
+      "region": "NI",
+      "date": "2027-04-06T09:00:00+02:00"
+    },
+    {
+      "id": "abi27-ni-de",
+      "name": "Abitur: Deutsch",
+      "group": "Abitur",
+      "region": "NI",
+      "date": "2027-04-27T09:00:00+02:00"
+    },
+    {
+      "id": "abi27-ni-en",
+      "name": "Abitur: Englisch",
+      "group": "Abitur",
+      "region": "NI",
+      "date": "2027-04-30T09:00:00+02:00"
+    },
+    {
+      "id": "abi27-ni-ma",
+      "name": "Abitur: Mathe",
+      "group": "Abitur",
+      "region": "NI",
+      "date": "2027-05-05T09:00:00+02:00"
+    },
+    {
+      "id": "abi27-nw-start",
+      "name": "Abitur: erste Prüfung",
+      "group": "Abitur",
+      "region": "NW",
+      "date": "2027-04-13T09:00:00+02:00"
+    },
+    {
+      "id": "abi27-nw-de",
+      "name": "Abitur: Deutsch",
+      "group": "Abitur",
+      "region": "NW",
+      "date": "2027-04-27T09:00:00+02:00"
+    },
+    {
+      "id": "abi27-nw-en",
+      "name": "Abitur: Englisch",
+      "group": "Abitur",
+      "region": "NW",
+      "date": "2027-04-30T09:00:00+02:00"
+    },
+    {
+      "id": "abi27-nw-ma",
+      "name": "Abitur: Mathe",
+      "group": "Abitur",
+      "region": "NW",
+      "date": "2027-05-05T09:00:00+02:00"
+    },
+    {
+      "id": "abi27-rp-start",
+      "name": "Abitur: erste Prüfung",
+      "group": "Abitur",
+      "region": "RP",
+      "date": "2027-04-16T09:00:00+02:00"
+    },
+    {
+      "id": "abi27-rp-de",
+      "name": "Abitur: Deutsch",
+      "group": "Abitur",
+      "region": "RP",
+      "date": "2027-04-27T09:00:00+02:00"
+    },
+    {
+      "id": "abi27-rp-en",
+      "name": "Abitur: Englisch",
+      "group": "Abitur",
+      "region": "RP",
+      "date": "2027-04-30T09:00:00+02:00"
+    },
+    {
+      "id": "abi27-rp-ma",
+      "name": "Abitur: Mathe",
+      "group": "Abitur",
+      "region": "RP",
+      "date": "2027-05-05T09:00:00+02:00"
+    },
+    {
+      "id": "abi27-rp9-start",
+      "name": "Abitur: erste Prüfung",
+      "group": "Abitur",
+      "region": "RP9",
+      "date": "2027-01-12T09:00:00+01:00"
+    },
+    {
+      "id": "abi27-rp9-de",
+      "name": "Abitur: Deutsch",
+      "group": "Abitur",
+      "region": "RP9",
+      "date": "2027-01-13T09:00:00+01:00"
+    },
+    {
+      "id": "abi27-rp9-en",
+      "name": "Abitur: Englisch",
+      "group": "Abitur",
+      "region": "RP9",
+      "date": "2027-01-15T09:00:00+01:00"
+    },
+    {
+      "id": "abi27-rp9-ma",
+      "name": "Abitur: Mathe",
+      "group": "Abitur",
+      "region": "RP9",
+      "date": "2027-01-20T09:00:00+01:00"
+    },
+    {
+      "id": "abi27-sl-start",
+      "name": "Abitur: erste Prüfung",
+      "group": "Abitur",
+      "region": "SL",
+      "date": "2027-04-13T09:00:00+02:00"
+    },
+    {
+      "id": "abi27-sl-de",
+      "name": "Abitur: Deutsch",
+      "group": "Abitur",
+      "region": "SL",
+      "date": "2027-04-28T09:00:00+02:00"
+    },
+    {
+      "id": "abi27-sl-en",
+      "name": "Abitur: Englisch",
+      "group": "Abitur",
+      "region": "SL",
+      "date": "2027-04-30T09:00:00+02:00"
+    },
+    {
+      "id": "abi27-sl-ma",
+      "name": "Abitur: Mathe",
+      "group": "Abitur",
+      "region": "SL",
+      "date": "2027-05-05T09:00:00+02:00"
+    },
+    {
+      "id": "abi27-sn-start",
+      "name": "Abitur: erste Prüfung",
+      "group": "Abitur",
+      "region": "SN",
+      "date": "2027-04-19T09:00:00+02:00"
+    },
+    {
+      "id": "abi27-sn-de",
+      "name": "Abitur: Deutsch",
+      "group": "Abitur",
+      "region": "SN",
+      "date": "2027-04-27T09:00:00+02:00"
+    },
+    {
+      "id": "abi27-sn-en",
+      "name": "Abitur: Englisch",
+      "group": "Abitur",
+      "region": "SN",
+      "date": "2027-04-30T09:00:00+02:00"
+    },
+    {
+      "id": "abi27-sn-ma",
+      "name": "Abitur: Mathe",
+      "group": "Abitur",
+      "region": "SN",
+      "date": "2027-05-05T09:00:00+02:00"
+    },
+    {
+      "id": "abi27-st-start",
+      "name": "Abitur: erste Prüfung",
+      "group": "Abitur",
+      "region": "ST",
+      "date": "2027-04-13T09:00:00+02:00"
+    },
+    {
+      "id": "abi27-st-de",
+      "name": "Abitur: Deutsch",
+      "group": "Abitur",
+      "region": "ST",
+      "date": "2027-04-27T09:00:00+02:00"
+    },
+    {
+      "id": "abi27-st-en",
+      "name": "Abitur: Englisch",
+      "group": "Abitur",
+      "region": "ST",
+      "date": "2027-04-30T09:00:00+02:00"
+    },
+    {
+      "id": "abi27-st-ma",
+      "name": "Abitur: Mathe",
+      "group": "Abitur",
+      "region": "ST",
+      "date": "2027-05-05T09:00:00+02:00"
+    },
+    {
+      "id": "abi27-sh-start",
+      "name": "Abitur: erste Prüfung",
+      "group": "Abitur",
+      "region": "SH",
+      "date": "2027-03-24T09:00:00+01:00"
+    },
+    {
+      "id": "abi27-sh-de",
+      "name": "Abitur: Deutsch",
+      "group": "Abitur",
+      "region": "SH",
+      "date": "2027-04-27T09:00:00+02:00"
+    },
+    {
+      "id": "abi27-sh-en",
+      "name": "Abitur: Englisch",
+      "group": "Abitur",
+      "region": "SH",
+      "date": "2027-04-30T09:00:00+02:00"
+    },
+    {
+      "id": "abi27-sh-ma",
+      "name": "Abitur: Mathe",
+      "group": "Abitur",
+      "region": "SH",
+      "date": "2027-05-05T09:00:00+02:00"
+    },
+    {
+      "id": "abi27-th-start",
+      "name": "Abitur: erste Prüfung",
+      "group": "Abitur",
+      "region": "TH",
+      "date": "2027-04-16T09:00:00+02:00"
+    },
+    {
+      "id": "abi27-th-de",
+      "name": "Abitur: Deutsch",
+      "group": "Abitur",
+      "region": "TH",
+      "date": "2027-04-27T09:00:00+02:00"
+    },
+    {
+      "id": "abi27-th-en",
+      "name": "Abitur: Englisch",
+      "group": "Abitur",
+      "region": "TH",
+      "date": "2027-04-30T09:00:00+02:00"
+    },
+    {
+      "id": "abi27-th-ma",
+      "name": "Abitur: Mathe",
+      "group": "Abitur",
+      "region": "TH",
+      "date": "2027-05-05T09:00:00+02:00"
+    },
+    {
+      "id": "msa27-by-de",
+      "name": "Realschule: Deutsch",
+      "group": "MSA",
+      "region": "BY",
+      "date": "2027-06-23T09:00:00+02:00"
+    },
+    {
+      "id": "msa27-by-ma",
+      "name": "Realschule: Mathe",
+      "group": "MSA",
+      "region": "BY",
+      "date": "2027-06-28T09:00:00+02:00"
+    },
+    {
+      "id": "msa27-by-en",
+      "name": "Realschule: Englisch",
+      "group": "MSA",
+      "region": "BY",
+      "date": "2027-06-25T09:00:00+02:00"
+    },
+    {
+      "id": "msa27-be-de",
+      "name": "MSA: Deutsch",
+      "group": "MSA",
+      "region": "BE",
+      "date": "2027-04-08T09:00:00+02:00"
+    },
+    {
+      "id": "msa27-be-ma",
+      "name": "MSA: Mathe",
+      "group": "MSA",
+      "region": "BE",
+      "date": "2027-04-15T09:00:00+02:00"
+    },
+    {
+      "id": "msa27-be-en",
+      "name": "MSA: Englisch",
+      "group": "MSA",
+      "region": "BE",
+      "date": "2027-04-13T09:00:00+02:00"
+    },
+    {
+      "id": "msa27-bb-de",
+      "name": "MSA: Deutsch",
+      "group": "MSA",
+      "region": "BB",
+      "date": "2027-04-27T09:00:00+02:00"
+    },
+    {
+      "id": "msa27-bb-ma",
+      "name": "MSA: Mathe",
+      "group": "MSA",
+      "region": "BB",
+      "date": "2027-05-04T09:00:00+02:00"
+    },
+    {
+      "id": "msa27-bb-en",
+      "name": "MSA: Englisch",
+      "group": "MSA",
+      "region": "BB",
+      "date": "2027-04-29T09:00:00+02:00"
+    },
+    {
+      "id": "msa27-hb-de",
+      "name": "MSA: Deutsch",
+      "group": "MSA",
+      "region": "HB",
+      "date": "2027-05-12T09:00:00+02:00"
+    },
+    {
+      "id": "msa27-hb-ma",
+      "name": "MSA: Mathe",
+      "group": "MSA",
+      "region": "HB",
+      "date": "2027-05-19T09:00:00+02:00"
+    },
+    {
+      "id": "msa27-hb-en",
+      "name": "MSA: Englisch",
+      "group": "MSA",
+      "region": "HB",
+      "date": "2027-05-14T09:00:00+02:00"
+    },
+    {
+      "id": "msa27-he-de",
+      "name": "Realschulabschluss: Deutsch",
+      "group": "MSA",
+      "region": "HE",
+      "date": "2027-05-12T09:00:00+02:00"
+    },
+    {
+      "id": "msa27-he-ma",
+      "name": "Realschulabschluss: Mathe",
+      "group": "MSA",
+      "region": "HE",
+      "date": "2027-05-14T09:00:00+02:00"
+    },
+    {
+      "id": "msa27-he-en",
+      "name": "Realschulabschluss: Englisch",
+      "group": "MSA",
+      "region": "HE",
+      "date": "2027-05-10T09:00:00+02:00"
+    },
+    {
+      "id": "msa27-mv-de",
+      "name": "Mittlere Reife: Deutsch",
+      "group": "MSA",
+      "region": "MV",
+      "date": "2027-05-19T09:00:00+02:00"
+    },
+    {
+      "id": "msa27-mv-ma",
+      "name": "Mittlere Reife: Mathe",
+      "group": "MSA",
+      "region": "MV",
+      "date": "2027-05-21T09:00:00+02:00"
+    },
+    {
+      "id": "msa27-mv-en",
+      "name": "Mittlere Reife: Englisch",
+      "group": "MSA",
+      "region": "MV",
+      "date": "2027-05-13T09:00:00+02:00"
+    },
+    {
+      "id": "msa27-ni-de",
+      "name": "Abschluss 10: Deutsch",
+      "group": "MSA",
+      "region": "NI",
+      "date": "2027-05-10T09:00:00+02:00"
+    },
+    {
+      "id": "msa27-ni-ma",
+      "name": "Abschluss 10: Mathe",
+      "group": "MSA",
+      "region": "NI",
+      "date": "2027-05-20T09:00:00+02:00"
+    },
+    {
+      "id": "msa27-ni-en",
+      "name": "Abschluss 10: Englisch",
+      "group": "MSA",
+      "region": "NI",
+      "date": "2027-05-14T09:00:00+02:00"
+    },
+    {
+      "id": "msa27-nw-de",
+      "name": "ZP10: Deutsch",
+      "group": "MSA",
+      "region": "NW",
+      "date": "2027-05-11T09:00:00+02:00"
+    },
+    {
+      "id": "msa27-nw-ma",
+      "name": "ZP10: Mathe",
+      "group": "MSA",
+      "region": "NW",
+      "date": "2027-05-20T09:00:00+02:00"
+    },
+    {
+      "id": "msa27-nw-en",
+      "name": "ZP10: Englisch",
+      "group": "MSA",
+      "region": "NW",
+      "date": "2027-05-13T09:00:00+02:00"
+    },
+    {
+      "id": "msa27-sl-de",
+      "name": "MBA: Deutsch",
+      "group": "MSA",
+      "region": "SL",
+      "date": "2027-02-23T09:00:00+01:00"
+    },
+    {
+      "id": "msa27-sl-ma",
+      "name": "MBA: Mathe",
+      "group": "MSA",
+      "region": "SL",
+      "date": "2027-02-17T09:00:00+01:00"
+    },
+    {
+      "id": "msa27-sl-en",
+      "name": "MBA: Englisch",
+      "group": "MSA",
+      "region": "SL",
+      "date": "2027-02-19T09:00:00+01:00"
+    },
+    {
+      "id": "msa27-sn-de",
+      "name": "Realschulabschluss: Deutsch",
+      "group": "MSA",
+      "region": "SN",
+      "date": "2027-05-12T09:00:00+02:00"
+    },
+    {
+      "id": "msa27-sn-ma",
+      "name": "Realschulabschluss: Mathe",
+      "group": "MSA",
+      "region": "SN",
+      "date": "2027-05-14T09:00:00+02:00"
+    },
+    {
+      "id": "msa27-sn-en",
+      "name": "Realschulabschluss: Englisch",
+      "group": "MSA",
+      "region": "SN",
+      "date": "2027-05-10T09:00:00+02:00"
+    },
+    {
+      "id": "msa27-st-de",
+      "name": "Realschulabschluss: Deutsch",
+      "group": "MSA",
+      "region": "ST",
+      "date": "2027-04-19T09:00:00+02:00"
+    },
+    {
+      "id": "msa27-st-ma",
+      "name": "Realschulabschluss: Mathe",
+      "group": "MSA",
+      "region": "ST",
+      "date": "2027-04-23T09:00:00+02:00"
+    },
+    {
+      "id": "msa27-st-en",
+      "name": "Realschulabschluss: Englisch",
+      "group": "MSA",
+      "region": "ST",
+      "date": "2027-04-21T09:00:00+02:00"
+    },
+    {
+      "id": "msa27-sh-de",
+      "name": "MSA: Deutsch",
+      "group": "MSA",
+      "region": "SH",
+      "date": "2027-04-29T09:00:00+02:00"
+    },
+    {
+      "id": "msa27-sh-ma",
+      "name": "MSA: Mathe",
+      "group": "MSA",
+      "region": "SH",
+      "date": "2027-05-11T09:00:00+02:00"
+    },
+    {
+      "id": "msa27-sh-en",
+      "name": "MSA: Englisch",
+      "group": "MSA",
+      "region": "SH",
+      "date": "2027-05-13T09:00:00+02:00"
+    },
+    {
+      "id": "msa27-th-de",
+      "name": "Realschulabschluss: Deutsch",
+      "group": "MSA",
+      "region": "TH",
+      "date": "2027-06-04T09:00:00+02:00"
+    },
+    {
+      "id": "msa27-th-ma",
+      "name": "Realschulabschluss: Mathe",
+      "group": "MSA",
+      "region": "TH",
+      "date": "2027-06-07T09:00:00+02:00"
+    },
+    {
+      "id": "msa27-th-en",
+      "name": "Realschulabschluss: Englisch",
+      "group": "MSA",
+      "region": "TH",
+      "date": "2027-06-09T09:00:00+02:00"
+    },
+    {
+      "id": "msa27-by-m10-de",
+      "name": "Mittelschule M10: Deutsch",
+      "group": "MSA",
+      "region": "BY",
+      "date": "2027-06-17T09:00:00+02:00"
+    },
+    {
+      "id": "msa27-by-m10-en",
+      "name": "Mittelschule M10: Englisch",
+      "group": "MSA",
+      "region": "BY",
+      "date": "2027-06-21T09:00:00+02:00"
+    },
+    {
+      "id": "msa27-by-m10-ma",
+      "name": "Mittelschule M10: Mathe",
+      "group": "MSA",
+      "region": "BY",
+      "date": "2027-06-23T09:00:00+02:00"
+    },
+    {
+      "id": "ihk-s27-kfm",
+      "name": "Kaufmännische Berufe",
+      "group": "IHK",
+      "region": "IHK",
+      "date": "2027-04-27T09:00:00+02:00"
+    },
+    {
+      "id": "ihk-s27-it",
+      "name": "IT-Berufe",
+      "group": "IHK",
+      "region": "IHK",
+      "date": "2027-04-28T09:00:00+02:00"
+    },
+    {
+      "id": "ihk-s27-tech",
+      "name": "Gewerblich-technische Berufe",
+      "group": "IHK",
+      "region": "IHK",
+      "date": "2027-05-11T09:00:00+02:00"
+    },
+    {
+      "id": "impp-m1-f27",
+      "name": "M1 (Physikum) Frühjahr",
+      "group": "M1",
+      "region": "MED",
+      "date": "2027-03-16T09:00:00+01:00"
+    },
+    {
+      "id": "impp-m2-f27",
+      "name": "M2 Frühjahr",
+      "group": "M2",
+      "region": "MED",
+      "date": "2027-04-13T09:00:00+02:00"
+    },
+    {
+      "id": "impp-m1-h27",
+      "name": "M1 (Physikum) Herbst",
+      "group": "M1",
+      "region": "MED",
+      "date": "2027-08-24T09:00:00+02:00"
+    },
+    {
+      "id": "impp-m2-h27",
+      "name": "M2 Herbst",
+      "group": "M2",
+      "region": "MED",
+      "date": "2027-10-12T09:00:00+02:00"
+    }
+  ]
+}
