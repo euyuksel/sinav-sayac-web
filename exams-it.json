@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-16",
+  "exams": [
+    {
+      "id": "maturita27-1",
+      "name": "Maturità: prima prova",
+      "group": "Maturità",
+      "date": "2027-06-16T08:30:00+02:00"
+    },
+    {
+      "id": "maturita27-2",
+      "name": "Maturità: seconda prova",
+      "group": "Maturità",
+      "date": "2027-06-17T08:30:00+02:00"
+    },
+    {
+      "id": "maturita27-s1",
+      "name": "Maturità: prima prova suppletiva",
+      "group": "Maturità",
+      "date": "2027-07-01T08:30:00+02:00"
+    }
+  ]
+}
