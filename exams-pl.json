@@ -1,0 +1,156 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-16",
+  "exams": [
+    {
+      "id": "matura27-pol-p",
+      "name": "Matura: Język polski (podstawowy)",
+      "group": "Matura",
+      "date": "2027-05-04T09:00:00+02:00"
+    },
+    {
+      "id": "matura27-mat-p",
+      "name": "Matura: Matematyka (podstawowy)",
+      "group": "Matura",
+      "date": "2027-05-05T09:00:00+02:00"
+    },
+    {
+      "id": "matura27-obc-p",
+      "name": "Matura: Język obcy (podstawowy)",
+      "group": "Matura",
+      "date": "2027-05-06T09:00:00+02:00"
+    },
+    {
+      "id": "matura27-ang-r",
+      "name": "Matura: Język angielski (rozszerzony)",
+      "group": "Matura",
+      "date": "2027-05-07T09:00:00+02:00"
+    },
+    {
+      "id": "matura27-bio",
+      "name": "Matura: Biologia",
+      "group": "Matura",
+      "date": "2027-05-10T09:00:00+02:00"
+    },
+    {
+      "id": "matura27-fil",
+      "name": "Matura: Filozofia",
+      "group": "Matura",
+      "date": "2027-05-10T14:00:00+02:00"
+    },
+    {
+      "id": "matura27-mat-r",
+      "name": "Matura: Matematyka (rozszerzony)",
+      "group": "Matura",
+      "date": "2027-05-11T09:00:00+02:00"
+    },
+    {
+      "id": "matura27-ros-r",
+      "name": "Matura: Język rosyjski (rozszerzony)",
+      "group": "Matura",
+      "date": "2027-05-11T14:00:00+02:00"
+    },
+    {
+      "id": "matura27-wos",
+      "name": "Matura: Wiedza o społeczeństwie",
+      "group": "Matura",
+      "date": "2027-05-12T09:00:00+02:00"
+    },
+    {
+      "id": "matura27-niem-r",
+      "name": "Matura: Język niemiecki (rozszerzony)",
+      "group": "Matura",
+      "date": "2027-05-12T14:00:00+02:00"
+    },
+    {
+      "id": "matura27-chem",
+      "name": "Matura: Chemia",
+      "group": "Matura",
+      "date": "2027-05-13T09:00:00+02:00"
+    },
+    {
+      "id": "matura27-hsz",
+      "name": "Matura: Historia sztuki",
+      "group": "Matura",
+      "date": "2027-05-13T14:00:00+02:00"
+    },
+    {
+      "id": "matura27-geo",
+      "name": "Matura: Geografia",
+      "group": "Matura",
+      "date": "2027-05-14T09:00:00+02:00"
+    },
+    {
+      "id": "matura27-ukr-r",
+      "name": "Matura: Język ukraiński (rozszerzony)",
+      "group": "Matura",
+      "date": "2027-05-14T14:00:00+02:00"
+    },
+    {
+      "id": "matura27-inf",
+      "name": "Matura: Informatyka",
+      "group": "Matura",
+      "date": "2027-05-17T09:00:00+02:00"
+    },
+    {
+      "id": "matura27-his",
+      "name": "Matura: Historia",
+      "group": "Matura",
+      "date": "2027-05-18T09:00:00+02:00"
+    },
+    {
+      "id": "matura27-fr-r",
+      "name": "Matura: Język francuski (rozszerzony)",
+      "group": "Matura",
+      "date": "2027-05-18T14:00:00+02:00"
+    },
+    {
+      "id": "matura27-fiz",
+      "name": "Matura: Fizyka",
+      "group": "Matura",
+      "date": "2027-05-19T09:00:00+02:00"
+    },
+    {
+      "id": "matura27-hisz-r",
+      "name": "Matura: Język hiszpański (rozszerzony)",
+      "group": "Matura",
+      "date": "2027-05-19T14:00:00+02:00"
+    },
+    {
+      "id": "matura27-pol-r",
+      "name": "Matura: Język polski (rozszerzony)",
+      "group": "Matura",
+      "date": "2027-05-20T09:00:00+02:00"
+    },
+    {
+      "id": "matura27-wl-r",
+      "name": "Matura: Język włoski (rozszerzony)",
+      "group": "Matura",
+      "date": "2027-05-20T14:00:00+02:00"
+    },
+    {
+      "id": "matura27-biz",
+      "name": "Matura: Biznes i zarządzanie",
+      "group": "Matura",
+      "date": "2027-05-21T09:00:00+02:00"
+    },
+    {
+      "id": "e8-27-pol",
+      "name": "Egzamin ósmoklasisty: Język polski",
+      "group": "E8",
+      "date": "2027-05-10T09:00:00+02:00"
+    },
+    {
+      "id": "e8-27-mat",
+      "name": "Egzamin ósmoklasisty: Matematyka",
+      "group": "E8",
+      "date": "2027-05-11T09:00:00+02:00"
+    },
+    {
+      "id": "e8-27-obc",
+      "name": "Egzamin ósmoklasisty: Język obcy",
+      "group": "E8",
+      "date": "2027-05-12T09:00:00+02:00"
+    }
+  ]
+}
