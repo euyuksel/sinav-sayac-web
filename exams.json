@@ -1,6 +1,6 @@
 {
-  "version": 1,
-  "updatedAt": "2026-12-09",
+  "version": 2,
+  "updatedAt": "2026-12-22",
   "exams": [
     {
       "id": "msu-2027",
@@ -13,6 +13,18 @@
       "name": "ALES/1",
       "group": "ALES",
       "date": "2027-04-18T10:15:00+03:00"
+    },
+    {
+      "id": "ags-2027",
+      "name": "AGS",
+      "group": "AGS",
+      "date": "2027-05-08T10:15:00+03:00"
+    },
+    {
+      "id": "oabt-2027",
+      "name": "AGS · ÖABT",
+      "group": "AGS",
+      "date": "2027-05-09T10:15:00+03:00"
     },
     {
       "id": "lgs-2027",
