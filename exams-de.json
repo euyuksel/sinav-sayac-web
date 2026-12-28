@@ -1,6 +1,6 @@
 {
-  "version": 1,
-  "updatedAt": "2026-12-10",
+  "version": 2,
+  "updatedAt": "2026-12-28",
   "regions": [
     {
       "id": "BW",
@@ -884,6 +884,482 @@
       "group": "M2",
       "region": "MED",
       "date": "2027-10-12T09:00:00+02:00"
+    },
+    {
+      "id": "msa27-bw-de",
+      "name": "Realschulabschluss: Deutsch",
+      "group": "MSA",
+      "region": "BW",
+      "date": "2027-04-27T09:00:00+02:00"
+    },
+    {
+      "id": "msa27-bw-ma",
+      "name": "Realschulabschluss: Mathe",
+      "group": "MSA",
+      "region": "BW",
+      "date": "2027-04-29T09:00:00+02:00"
+    },
+    {
+      "id": "msa27-bw-en",
+      "name": "Realschulabschluss: Englisch",
+      "group": "MSA",
+      "region": "BW",
+      "date": "2027-05-03T09:00:00+02:00"
+    },
+    {
+      "id": "msa27-hh-de",
+      "name": "MSA: Deutsch",
+      "group": "MSA",
+      "region": "HH",
+      "date": "2027-04-09T09:00:00+02:00"
+    },
+    {
+      "id": "msa27-hh-ma",
+      "name": "MSA: Mathe",
+      "group": "MSA",
+      "region": "HH",
+      "date": "2027-04-13T09:00:00+02:00"
+    },
+    {
+      "id": "abi28-bw-start",
+      "name": "Abitur 2028: erste Prüfung",
+      "group": "Abitur",
+      "region": "BW",
+      "date": "2028-04-25T09:00:00+02:00"
+    },
+    {
+      "id": "abi28-bw-de",
+      "name": "Abitur 2028: Deutsch",
+      "group": "Abitur",
+      "region": "BW",
+      "date": "2028-04-26T09:00:00+02:00"
+    },
+    {
+      "id": "abi28-bw-en",
+      "name": "Abitur 2028: Englisch",
+      "group": "Abitur",
+      "region": "BW",
+      "date": "2028-04-28T09:00:00+02:00"
+    },
+    {
+      "id": "abi28-bw-ma",
+      "name": "Abitur 2028: Mathe",
+      "group": "Abitur",
+      "region": "BW",
+      "date": "2028-05-03T09:00:00+02:00"
+    },
+    {
+      "id": "abi28-by-de",
+      "name": "Abitur 2028: Deutsch",
+      "group": "Abitur",
+      "region": "BY",
+      "date": "2028-04-26T09:00:00+02:00"
+    },
+    {
+      "id": "abi28-by-en",
+      "name": "Abitur 2028: Englisch",
+      "group": "Abitur",
+      "region": "BY",
+      "date": "2028-04-28T09:00:00+02:00"
+    },
+    {
+      "id": "abi28-by-ma",
+      "name": "Abitur 2028: Mathe",
+      "group": "Abitur",
+      "region": "BY",
+      "date": "2028-05-03T09:00:00+02:00"
+    },
+    {
+      "id": "abi28-be-start",
+      "name": "Abitur 2028: erste Prüfung",
+      "group": "Abitur",
+      "region": "BE",
+      "date": "2028-04-03T09:00:00+02:00"
+    },
+    {
+      "id": "abi28-be-de",
+      "name": "Abitur 2028: Deutsch",
+      "group": "Abitur",
+      "region": "BE",
+      "date": "2028-04-26T09:00:00+02:00"
+    },
+    {
+      "id": "abi28-be-en",
+      "name": "Abitur 2028: Englisch",
+      "group": "Abitur",
+      "region": "BE",
+      "date": "2028-04-28T09:00:00+02:00"
+    },
+    {
+      "id": "abi28-be-ma",
+      "name": "Abitur 2028: Mathe",
+      "group": "Abitur",
+      "region": "BE",
+      "date": "2028-05-03T09:00:00+02:00"
+    },
+    {
+      "id": "abi28-bb-start",
+      "name": "Abitur 2028: erste Prüfung",
+      "group": "Abitur",
+      "region": "BB",
+      "date": "2028-04-07T09:00:00+02:00"
+    },
+    {
+      "id": "abi28-bb-de",
+      "name": "Abitur 2028: Deutsch",
+      "group": "Abitur",
+      "region": "BB",
+      "date": "2028-04-26T09:00:00+02:00"
+    },
+    {
+      "id": "abi28-bb-en",
+      "name": "Abitur 2028: Englisch",
+      "group": "Abitur",
+      "region": "BB",
+      "date": "2028-04-28T09:00:00+02:00"
+    },
+    {
+      "id": "abi28-bb-ma",
+      "name": "Abitur 2028: Mathe",
+      "group": "Abitur",
+      "region": "BB",
+      "date": "2028-05-03T09:00:00+02:00"
+    },
+    {
+      "id": "abi28-hb-start",
+      "name": "Abitur 2028: erste Prüfung",
+      "group": "Abitur",
+      "region": "HB",
+      "date": "2028-04-25T09:00:00+02:00"
+    },
+    {
+      "id": "abi28-hb-de",
+      "name": "Abitur 2028: Deutsch",
+      "group": "Abitur",
+      "region": "HB",
+      "date": "2028-04-26T09:00:00+02:00"
+    },
+    {
+      "id": "abi28-hb-en",
+      "name": "Abitur 2028: Englisch",
+      "group": "Abitur",
+      "region": "HB",
+      "date": "2028-04-28T09:00:00+02:00"
+    },
+    {
+      "id": "abi28-hb-ma",
+      "name": "Abitur 2028: Mathe",
+      "group": "Abitur",
+      "region": "HB",
+      "date": "2028-05-03T09:00:00+02:00"
+    },
+    {
+      "id": "abi28-he-start",
+      "name": "Abitur 2028: erste Prüfung",
+      "group": "Abitur",
+      "region": "HE",
+      "date": "2028-04-20T09:00:00+02:00"
+    },
+    {
+      "id": "abi28-he-de",
+      "name": "Abitur 2028: Deutsch",
+      "group": "Abitur",
+      "region": "HE",
+      "date": "2028-04-26T09:00:00+02:00"
+    },
+    {
+      "id": "abi28-he-en",
+      "name": "Abitur 2028: Englisch",
+      "group": "Abitur",
+      "region": "HE",
+      "date": "2028-04-28T09:00:00+02:00"
+    },
+    {
+      "id": "abi28-he-ma",
+      "name": "Abitur 2028: Mathe",
+      "group": "Abitur",
+      "region": "HE",
+      "date": "2028-05-03T09:00:00+02:00"
+    },
+    {
+      "id": "abi28-mv-start",
+      "name": "Abitur 2028: erste Prüfung",
+      "group": "Abitur",
+      "region": "MV",
+      "date": "2028-03-29T09:00:00+02:00"
+    },
+    {
+      "id": "abi28-mv-de",
+      "name": "Abitur 2028: Deutsch",
+      "group": "Abitur",
+      "region": "MV",
+      "date": "2028-04-26T09:00:00+02:00"
+    },
+    {
+      "id": "abi28-mv-en",
+      "name": "Abitur 2028: Englisch",
+      "group": "Abitur",
+      "region": "MV",
+      "date": "2028-04-28T09:00:00+02:00"
+    },
+    {
+      "id": "abi28-mv-ma",
+      "name": "Abitur 2028: Mathe",
+      "group": "Abitur",
+      "region": "MV",
+      "date": "2028-05-03T09:00:00+02:00"
+    },
+    {
+      "id": "abi28-ni-start",
+      "name": "Abitur 2028: erste Prüfung",
+      "group": "Abitur",
+      "region": "NI",
+      "date": "2028-04-25T09:00:00+02:00"
+    },
+    {
+      "id": "abi28-ni-de",
+      "name": "Abitur 2028: Deutsch",
+      "group": "Abitur",
+      "region": "NI",
+      "date": "2028-04-26T09:00:00+02:00"
+    },
+    {
+      "id": "abi28-ni-en",
+      "name": "Abitur 2028: Englisch",
+      "group": "Abitur",
+      "region": "NI",
+      "date": "2028-04-28T09:00:00+02:00"
+    },
+    {
+      "id": "abi28-ni-ma",
+      "name": "Abitur 2028: Mathe",
+      "group": "Abitur",
+      "region": "NI",
+      "date": "2028-05-03T09:00:00+02:00"
+    },
+    {
+      "id": "abi28-nw-start",
+      "name": "Abitur 2028: erste Prüfung",
+      "group": "Abitur",
+      "region": "NW",
+      "date": "2028-04-25T09:00:00+02:00"
+    },
+    {
+      "id": "abi28-nw-de",
+      "name": "Abitur 2028: Deutsch",
+      "group": "Abitur",
+      "region": "NW",
+      "date": "2028-04-26T09:00:00+02:00"
+    },
+    {
+      "id": "abi28-nw-en",
+      "name": "Abitur 2028: Englisch",
+      "group": "Abitur",
+      "region": "NW",
+      "date": "2028-04-28T09:00:00+02:00"
+    },
+    {
+      "id": "abi28-nw-ma",
+      "name": "Abitur 2028: Mathe",
+      "group": "Abitur",
+      "region": "NW",
+      "date": "2028-05-03T09:00:00+02:00"
+    },
+    {
+      "id": "abi28-rp-start",
+      "name": "Abitur 2028: erste Prüfung",
+      "group": "Abitur",
+      "region": "RP",
+      "date": "2028-04-24T09:00:00+02:00"
+    },
+    {
+      "id": "abi28-rp-de",
+      "name": "Abitur 2028: Deutsch",
+      "group": "Abitur",
+      "region": "RP",
+      "date": "2028-04-26T09:00:00+02:00"
+    },
+    {
+      "id": "abi28-rp-en",
+      "name": "Abitur 2028: Englisch",
+      "group": "Abitur",
+      "region": "RP",
+      "date": "2028-04-28T09:00:00+02:00"
+    },
+    {
+      "id": "abi28-rp-ma",
+      "name": "Abitur 2028: Mathe",
+      "group": "Abitur",
+      "region": "RP",
+      "date": "2028-05-03T09:00:00+02:00"
+    },
+    {
+      "id": "abi28-rp9-start",
+      "name": "Abitur 2028: erste Prüfung",
+      "group": "Abitur",
+      "region": "RP9",
+      "date": "2028-01-11T09:00:00+01:00"
+    },
+    {
+      "id": "abi28-rp9-de",
+      "name": "Abitur 2028: Deutsch",
+      "group": "Abitur",
+      "region": "RP9",
+      "date": "2028-01-12T09:00:00+01:00"
+    },
+    {
+      "id": "abi28-rp9-en",
+      "name": "Abitur 2028: Englisch",
+      "group": "Abitur",
+      "region": "RP9",
+      "date": "2028-01-14T09:00:00+01:00"
+    },
+    {
+      "id": "abi28-rp9-ma",
+      "name": "Abitur 2028: Mathe",
+      "group": "Abitur",
+      "region": "RP9",
+      "date": "2028-01-19T09:00:00+01:00"
+    },
+    {
+      "id": "abi28-sh-start",
+      "name": "Abitur 2028: erste Prüfung",
+      "group": "Abitur",
+      "region": "SH",
+      "date": "2028-03-29T09:00:00+02:00"
+    },
+    {
+      "id": "abi28-sh-de",
+      "name": "Abitur 2028: Deutsch",
+      "group": "Abitur",
+      "region": "SH",
+      "date": "2028-04-26T09:00:00+02:00"
+    },
+    {
+      "id": "abi28-sh-en",
+      "name": "Abitur 2028: Englisch",
+      "group": "Abitur",
+      "region": "SH",
+      "date": "2028-04-28T09:00:00+02:00"
+    },
+    {
+      "id": "abi28-sh-ma",
+      "name": "Abitur 2028: Mathe",
+      "group": "Abitur",
+      "region": "SH",
+      "date": "2028-05-03T09:00:00+02:00"
+    },
+    {
+      "id": "msa28-bw-de",
+      "name": "Realschulabschluss 2028: Deutsch",
+      "group": "MSA",
+      "region": "BW",
+      "date": "2028-05-03T09:00:00+02:00"
+    },
+    {
+      "id": "msa28-bw-ma",
+      "name": "Realschulabschluss 2028: Mathe",
+      "group": "MSA",
+      "region": "BW",
+      "date": "2028-05-05T09:00:00+02:00"
+    },
+    {
+      "id": "msa28-bw-en",
+      "name": "Realschulabschluss 2028: Englisch",
+      "group": "MSA",
+      "region": "BW",
+      "date": "2028-05-09T09:00:00+02:00"
+    },
+    {
+      "id": "msa28-be-de",
+      "name": "MSA 2028: Deutsch",
+      "group": "MSA",
+      "region": "BE",
+      "date": "2028-04-25T10:00:00+02:00"
+    },
+    {
+      "id": "msa28-be-ma",
+      "name": "MSA 2028: Mathe",
+      "group": "MSA",
+      "region": "BE",
+      "date": "2028-05-02T10:00:00+02:00"
+    },
+    {
+      "id": "msa28-be-en",
+      "name": "MSA 2028: Englisch",
+      "group": "MSA",
+      "region": "BE",
+      "date": "2028-04-27T10:00:00+02:00"
+    },
+    {
+      "id": "msa28-ni-de",
+      "name": "Abschluss 10 (2028): Deutsch",
+      "group": "MSA",
+      "region": "NI",
+      "date": "2028-05-22T08:00:00+02:00"
+    },
+    {
+      "id": "msa28-ni-ma",
+      "name": "Abschluss 10 (2028): Mathe",
+      "group": "MSA",
+      "region": "NI",
+      "date": "2028-05-29T08:00:00+02:00"
+    },
+    {
+      "id": "msa28-ni-en",
+      "name": "Abschluss 10 (2028): Englisch",
+      "group": "MSA",
+      "region": "NI",
+      "date": "2028-05-24T08:00:00+02:00"
+    },
+    {
+      "id": "msa28-nw-de",
+      "name": "ZP10 2028: Deutsch",
+      "group": "MSA",
+      "region": "NW",
+      "date": "2028-05-17T09:00:00+02:00"
+    },
+    {
+      "id": "msa28-nw-ma",
+      "name": "ZP10 2028: Mathe",
+      "group": "MSA",
+      "region": "NW",
+      "date": "2028-05-24T09:00:00+02:00"
+    },
+    {
+      "id": "msa28-nw-en",
+      "name": "ZP10 2028: Englisch",
+      "group": "MSA",
+      "region": "NW",
+      "date": "2028-05-19T09:00:00+02:00"
+    },
+    {
+      "id": "impp-m1-f28",
+      "name": "M1 (Physikum) Frühjahr 2028",
+      "group": "M1",
+      "region": "MED",
+      "date": "2028-03-14T09:00:00+01:00"
+    },
+    {
+      "id": "impp-m2-f28",
+      "name": "M2 Frühjahr 2028",
+      "group": "M2",
+      "region": "MED",
+      "date": "2028-04-04T09:00:00+02:00"
+    },
+    {
+      "id": "impp-m1-h28",
+      "name": "M1 (Physikum) Herbst 2028",
+      "group": "M1",
+      "region": "MED",
+      "date": "2028-08-22T09:00:00+02:00"
+    },
+    {
+      "id": "impp-m2-h28",
+      "name": "M2 Herbst 2028",
+      "group": "M2",
+      "region": "MED",
+      "date": "2028-10-17T09:00:00+02:00"
     }
   ]
 }
